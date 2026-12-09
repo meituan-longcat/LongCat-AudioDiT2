@@ -3,7 +3,7 @@
 **面向自回归与非自回归扩散语音合成的统一后训练框架**
 
 <div align="center">
-  <img src="assets/LongCat-AudioDiT.svg" width="45%" alt="LongCat-AudioDiT 标志" />
+  <img src="assets/LongCat-AudioDiT.svg" width="45%" alt="LongCat-AudioDiT2 标志" />
 </div>
 
 <hr />

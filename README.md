@@ -3,7 +3,7 @@
 **Unified Post-Training for Autoregressive and Non-Autoregressive Diffusion TTS**
 
 <div align="center">
-  <img src="assets/LongCat-AudioDiT.svg" width="45%" alt="LongCat-AudioDiT logo" />
+  <img src="assets/LongCat-AudioDiT.svg" width="45%" alt="LongCat-AudioDiT2 logo" />
 </div>
 
 <hr />
