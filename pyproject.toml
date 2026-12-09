@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longcat-audiodit"
+version = "0.1.0"
+description = "Explicit PEFT training and Hugging Face inference for LongCat-AudioDiT2"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.6,<3", "transformers>=4.52.3,<5", "accelerate>=1.0",
+  "safetensors>=0.4.3", "einops>=0.8", "torchdiffeq==0.2.5",
+  "numpy>=1.24", "soundfile>=0.12", "sentencepiece>=0.1.99", "torchaudio>=2.6,<3",
+]
+
+[project.optional-dependencies]
+train = ["peft>=0.17,<0.19"]
+
+[project.scripts]
+longcat-audiodit = "longcat_audiodit.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+exclude = ["src/longcat_audiodit/core"]

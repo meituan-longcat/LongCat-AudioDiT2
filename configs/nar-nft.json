@@ -1,0 +1,27 @@
+{
+  "mode": "nft",
+  "lora": {
+    "lora_dim": 128,
+    "lora_alpha": 256
+  },
+  "training": {
+    "samples": 32,
+    "precision": "bf16",
+    "policy_lr": 0.0001,
+    "weight_decay": 0.001,
+    "max_grad_norm": 1.0,
+    "rollout_steps": 16,
+    "nft_timesteps": 8,
+    "nft_weight": 1.0,
+    "nft_beta": 1.0,
+    "advantage_clip": 5.0,
+    "reference_weight": 0.0001,
+    "old_decay_type": 1,
+    "old_sync_interval": 1,
+    "ema_decay": 0.9,
+    "ema_interval": 1,
+    "policy_warmup_steps": 1
+  },
+  "global_std": true,
+  "reward": {}
+}
