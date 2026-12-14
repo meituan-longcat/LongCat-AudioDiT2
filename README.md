@@ -9,7 +9,7 @@
 <hr />
 
 <div align="center">
-  <a href="./LongCat-AudioDiT2.pdf"><img alt="Paper PDF" src="https://img.shields.io/badge/Paper-PDF-b31b1b" /></a>
+  <a href="https://arxiv.org/abs/2612.16022"><img alt="Paper" src="https://img.shields.io/badge/arXiv-2612.16022-b31b1b" /></a>
   <a href="https://github.com/meituan-longcat/LongCat-AudioDiT2"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-LongCatAudioDiT2-a4b5d5?logo=github&amp;logoColor=white" /></a>
   <a href="./README_zh.md"><img src="https://img.shields.io/badge/README-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-0075ca" alt="简体中文" /></a>
 </div>
